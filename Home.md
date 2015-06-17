@@ -2,8 +2,8 @@ Welcome to the transforms wiki! This wiki page will document the xml tags that c
 
 **General structure of an SFR**
 
-    <f-component id="XXX_XXX_EXT.1" name="Component Name">
-     <f-element id="XXX_XXX_EXT.1.1">
+    <f-component id="ABC_ABC_EXT.1" name="Component Name">
+     <f-element id="ABC_ABC_EXT.1.1">
        <title>
        </title>
        <note role="application">
@@ -18,7 +18,7 @@ Welcome to the transforms wiki! This wiki page will document the xml tags that c
 There are generally four types of requirements; mandatory, selection based, objective, optional
 
 The type is set using; status="sel-based" or status="objective" or status="optional"
-*  Example:  ```<f-element id="XXX_XXX_EXT.1.1" status="objective">```
+*  Example:  ```<f-element id="ABC_ABC_EXT.1.1" status="objective">```
 
 **Assurance Activity**
 
