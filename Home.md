@@ -19,3 +19,22 @@ There are generally four types of requirements; mandatory, selection based, obje
 
 The type is set using; status="sel-based" or status="objective" or status="optional"
 *  Example:  ```<f-element id="XXX_XXX_EXT.1.1" status="objective">```
+
+**Assurance Activity**
+
+The assurance activity represents the work a NIAP Lab will perform to validate that a requirement has been met. Tests should be precise and repeatable. The general structure of an AA is as follows;
+
+     <aactivity>
+      <tss>
+      </tss>
+      <guidance>
+      </guidance>
+      <tests>
+        <testlist>
+           <test>
+           </test>
+           <test>
+           </test>
+        </testlist>
+      </tests>
+     </aactivity>
