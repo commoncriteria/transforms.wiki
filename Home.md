@@ -17,7 +17,7 @@ Welcome to the transforms wiki! This wiki page will document the xml tags that c
 
 There are generally four types of requirements; mandatory, selection based, objective, optional
 
-The type is set using; status="sel-based" or status="objective" or status="optional"
+The type is set using; status="threshold" or status="sel-based" or status="objective" or status="optional"
 *  Example:  ```<f-element id="ABC_ABC_EXT.1.1" status="objective">```
 
 **Assurance Activity**
