@@ -58,5 +58,11 @@ git branch -d new_branch
 git push
 ```
 
+### Forgot to clone with repository with --recursive/Transforms directory is empty
+Run the following command from the parent project directory:
+```
+git submodule init
+```
+
 These commands were adapted from the
 [git-scm book](https://git-scm.com/book/en/v2/Git-Tools-Submodules).
