@@ -46,6 +46,17 @@ If you made changes to both the transforms submodule and the parent project and 
 ```
 git push --recurse-submodules=on-demand
 ```
+***
+## Troubleshooting
+### Committed to a detached HEAD
+If you accidentally forgot to checkout a branch within the transforms directory and committed your changes you can run the below commands to merge your changes into the master branch. The _commit number_ can be obtained by running ```git log``` from within the _transforms_ directory.
+```
+git checkout master
+git branch new_branch <commit number>
+git merge new_branch
+git branch -d new_branch
+git push
+```
 
 These commands were adapted from the
 [git-scm book](https://git-scm.com/book/en/v2/Git-Tools-Submodules).
