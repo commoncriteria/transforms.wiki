@@ -1,5 +1,3 @@
-# Transforms
-
 ### Adding the Transforms project as a Submodule
 This project is meant to be used as a submodule to other CC projects. 
 Run the following commands in the project directory where you want the _transforms_ submodule to be created.
@@ -31,16 +29,20 @@ If you plan on making changes to the transforms project from this directory you 
 ```git checkout master```
 
 ### Make changes to a submodule
-Within the submodule directory run the following command
+First make sure you are on a branch within the submodule directory and up to date with the upstream version of the _transforms_ submodule. 
 ```
 git checkout master
 git submodule update --remote --merge
 ```
-Make changes like normal to the submodule files and then commit the changes.
+Now you can make changes within the transforms directory as if it's a normal git project. If you then want those changes to be applied to the parent project for others to use then you must change into the parent directory and run the following commands:
+```
+git add transforms
+git commit -m 'Updated to new version of transforms submodule'
+git push
+```
 
-### Pushing new updates to transforms submodule when in a parent project
-Run inside the parent project.
-
+### Pushing new updates to transforms submodule and parent project
+If you made changes to both the transforms submodule and the parent project and would like to push them at the same time you can run the following command from the project parent directory:
 ```
 git push --recurse-submodules=on-demand
 ```
