@@ -66,3 +66,24 @@ git submodule init
 
 These commands were adapted from the
 [git-scm book](https://git-scm.com/book/en/v2/Git-Tools-Submodules).
+
+
+### Submodule conflicts - Resolve in Favor of Remote transforms
+```
+   cd transforms
+   git fetch
+   git checkout origin/branch-name 
+
+Replace branch-name with the branch you're merging into in your main project.
+
+   cd .. 
+   git add transforms 
+   git commit -m "Update transforms to remote version"
+   git push
+```
+
+Alternative Method (Using git submodule update):
+```
+   git submodule update --remote --merge transforms
+```
+
